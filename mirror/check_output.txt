@@ -1,0 +1,27 @@
+python3 -B verify.py
+certified 9+2*11 roots,  740 center pieces; 9528 leaves; max depth 9
+certified 9+2*11 roots,  740 center pieces; 9651 leaves; max depth 7
+common endpoint order checked
+permutation checked: 05 13 46 89, fixed 2 7 10
+
+python3 -B reject.py
+line 0 corruptions rejected 20
+line 1 corruptions rejected 20
+
+python3 -B independent.py
+0 740 94720 [5.2157996820123336961556481364292642135778620628071780591528516179000178268883592250963404508822e-84 +/- 3.14e-179]
+1 740 94720 [5.0896919805943666876168846010419687573392552049105983041204209002042875333461703511026810996136e-84 +/- 1.30e-179]
+
+python3 -B cross.py (part I Sturm dependency on PYTHONPATH)
+test 0 H (12, 0) T (11, 1) Sturm 31
+test 1 H (12, 0) T (11, 1) Sturm 31
+test 2 H (12, 0) T (11, 1) Sturm 31
+test 3 H (12, 0) T (11, 1) Sturm 31
+test 4 H (12, 0) T (11, 1) Sturm 31
+test 5 H (12, 0) T (11, 1) Sturm 31
+test 6 H (10, 2) T (9, 3) Sturm 23
+second symmetric to first witness 0 (12, 0) (11, 1) 31
+second symmetric to first witness 1 (11, 1) (10, 2) 27
+second symmetric to first witness 3 (11, 1) (10, 2) 27
+second symmetric to first witness 5 (12, 0) (11, 1) 31
+second symmetric to first witness 8 (12, 0) (11, 1) 31
