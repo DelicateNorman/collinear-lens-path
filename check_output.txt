@@ -1,0 +1,64 @@
+$ python3 -B tube.py
+panel 1 leaves 504
+panel 2 leaves 504
+panel 3 leaves 447
+panel 4 leaves 376
+panel 5 leaves 326
+panel 6 leaves 320
+panel 7 leaves 320
+panel 8 leaves 320
+panel 9 leaves 256
+panel 10 leaves 256
+panel 11 leaves 256
+panel 12 leaves 256
+panel 13 leaves 256
+panel 14 leaves 246
+panel 15 leaves 216
+panel 16 leaves 219
+panel 17 leaves 233
+panel 18 leaves 237
+panel 19 leaves 240
+panel 20 leaves 241
+panel 21 leaves 237
+panel 22 leaves 234
+panel 23 leaves 244
+panel 24 leaves 282
+certified 9+2*11 roots, 480 center pieces; 7026 leaves; max depth 8
+
+$ python3 -B fourier.py
+480 coefficient norm comparisons; 61440 complex samples; max upper bound [5.1765413471327534914043798596106152039167851612374217592527281746736948641440172248709288647948e-84 +/- 2.42e-179]
+
+$ python3 -B negative.py
+15 corrupted certificates rejected
+
+$ PYTHONPATH=prior/lensplane python3 -B sturm.py
+normalized chord midpoint 23
+inclination 2 31 23 31 31
+inclination 3 31 23 31 31
+inclination 17 31 23 31 31
+inclination 210 31 23 31 31
+0 31
+1 31
+2 31
+3 31
+4 31
+5 31
+6 31
+7 31
+8 31
+9 31
+10 31
+11 31
+12 31
+13 31
+14 31
+15 31
+16 31
+17 31
+18 31
+19 31
+20 31
+21 31
+22 31
+23 31
+24 31
